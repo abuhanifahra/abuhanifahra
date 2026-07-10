@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Translation of Imām Bazdawī's Preface to Uṣūl al-Bazdawī | AHRA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --royal: #16305e;
+    --royal-deep: #0e2044;
+    --gold: #b8923a;
+    --gold-bright: #d4af5a;
+    --cream: #f9f5ea;
+    --cream-panel: #f2ecdb;
+    --ink: #2b2820;
+    --ink-soft: #55503f;
+    --hairline: #d9cfae;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 1.22rem;
+    line-height: 1.75;
+  }
+
+  /* ============ MASTHEAD ============ */
+  header.masthead {
+    background:
+      radial-gradient(ellipse 120% 90% at 50% -20%, #24457e 0%, var(--royal) 45%, var(--royal-deep) 100%);
+    color: var(--cream);
+    text-align: center;
+    padding: 4.5rem 1.5rem 4rem;
+    position: relative;
+  }
+  header.masthead::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 5px;
+    background: linear-gradient(90deg, transparent, var(--gold-bright) 20%, var(--gold-bright) 80%, transparent);
+  }
+
+  .basmala {
+    font-family: 'Amiri', serif;
+    font-size: 2.6rem;
+    color: var(--gold-bright);
+    margin-bottom: 2.2rem;
+    line-height: 1;
+  }
+
+  .series-label {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+    margin-bottom: 1.4rem;
+  }
+
+  h1.article-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height: 1.18;
+    max-width: 21ch;
+    margin: 0 auto 0.9rem;
+  }
+
+  .article-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(1.2rem, 2.6vw, 1.55rem);
+    color: #cfd8ea;
+    margin-bottom: 2.6rem;
+  }
+
+  .byline-block {
+    display: inline-block;
+    border-top: 1px solid rgba(212,175,90,0.55);
+    border-bottom: 1px solid rgba(212,175,90,0.55);
+    padding: 1.1rem 2.2rem;
+    font-size: 1.02rem;
+    line-height: 1.9;
+  }
+  .byline-block .role {
+    font-size: 0.72rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+    display: block;
+    line-height: 1.2;
+    margin-top: 0.75rem;
+  }
+  .byline-block .role:first-child { margin-top: 0; }
+  .byline-block .name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.28rem;
+    color: var(--cream);
+  }
+
+  /* ============ ARTICLE BODY ============ */
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 2rem;
+  }
+
+  p { margin-bottom: 1.35rem; }
+
+  em { font-style: italic; }
+
+  /* Section ornament divider */
+  .ornament {
+    text-align: center;
+    color: var(--gold);
+    font-size: 1.5rem;
+    margin: 3.2rem 0;
+    letter-spacing: 1.2rem;
+    text-indent: 1.2rem; /* balance letter-spacing */
+    user-select: none;
+  }
+
+  /* Section headings */
+  h2.section-head {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 2rem;
+    color: var(--royal);
+    text-align: center;
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
+  }
+  .section-eyebrow {
+    text-align: center;
+    font-size: 0.78rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.7rem;
+  }
+  .head-rule {
+    width: 3.2rem;
+    height: 2px;
+    background: var(--gold);
+    margin: 1.1rem auto 2.4rem;
+    border: none;
+  }
+
+  /* Translator's preface panel */
+  .translators-preface {
+    background: var(--cream-panel);
+    border-top: 3px double var(--gold);
+    border-bottom: 3px double var(--gold);
+    padding: 2.6rem 2.4rem 2rem;
+    margin: 0 0 1rem;
+  }
+  .translators-preface p { font-size: 1.16rem; }
+  .signoff {
+    text-align: right;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--royal);
+    margin-top: 1.6rem;
+  }
+
+  /* Drop cap for the opening of the translation */
+  .dropcap::first-letter {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 4.6rem;
+    line-height: 0.82;
+    float: left;
+    color: var(--royal);
+    padding: 0.08em 0.12em 0 0;
+  }
+
+  /* Attribution line ("Thus writes...") */
+  .attribution {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.35rem;
+    text-align: center;
+    color: var(--royal);
+    margin: 2.4rem 0 1.8rem;
+  }
+
+  /* The two-types list */
+  ol.knowledge-list {
+    list-style: none;
+    counter-reset: know;
+    margin: 1.8rem 0 2rem;
+  }
+  ol.knowledge-list li {
+    counter-increment: know;
+    position: relative;
+    padding: 0 0 0 3.4rem;
+    margin-bottom: 1.1rem;
+  }
+  ol.knowledge-list li::before {
+    content: counter(know);
+    position: absolute;
+    left: 0; top: 0.05rem;
+    width: 2.2rem; height: 2.2rem;
+    border: 1.5px solid var(--gold);
+    border-radius: 50%;
+    color: var(--royal);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  ol.knowledge-list .list-term {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: var(--royal);
+  }
+
+  /* Blockquotes (sayings) */
+  blockquote.saying {
+    margin: 2.2rem 1rem 2.2rem 0;
+    padding: 0.4rem 0 0.4rem 1.8rem;
+    border-left: 3px solid var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    line-height: 1.55;
+    font-style: italic;
+    color: var(--royal);
+  }
+  blockquote.saying .q-note {
+    display: block;
+    font-family: 'EB Garamond', serif;
+    font-style: normal;
+    font-size: 0.98rem;
+    color: var(--ink-soft);
+    margin-top: 0.7rem;
+    letter-spacing: 0.04em;
+  }
+
+  /* Quranic verse blocks */
+  figure.ayah {
+    background: var(--cream-panel);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 2rem 2rem 1.6rem;
+    margin: 2.4rem 0;
+    text-align: center;
+    position: relative;
+  }
+  figure.ayah::before {
+    content: "۞";
+    position: absolute;
+    top: -0.85rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--cream);
+    color: var(--gold);
+    padding: 0 0.7rem;
+    font-size: 1.3rem;
+  }
+  .ayah-arabic {
+    font-family: 'Amiri', serif;
+    font-size: 1.9rem;
+    line-height: 2.15;
+    direction: rtl;
+    color: var(--royal-deep);
+    margin-bottom: 1rem;
+  }
+  .ayah-translation {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.28rem;
+    color: var(--ink);
+  }
+  .ayah-ref {
+    display: block;
+    margin-top: 0.6rem;
+    font-family: 'EB Garamond', serif;
+    font-style: normal;
+    font-size: 0.85rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  /* Couplet */
+  .couplet {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    color: var(--royal);
+    margin: 2.2rem 0;
+  }
+
+  /* Footnote markers */
+  a.fnref {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.72em;
+    vertical-align: super;
+    line-height: 0;
+    text-decoration: none;
+    color: var(--gold);
+    font-weight: 600;
+    padding: 0 0.1em;
+  }
+  a.fnref:hover, a.fnref:focus { color: var(--royal); }
+
+  /* Closing colophon */
+  .colophon {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.45rem;
+    line-height: 1.9;
+    color: var(--royal);
+    margin: 2.6rem 0 1rem;
+  }
+
+  /* ============ ENDNOTES ============ */
+  section.endnotes {
+    max-width: 44rem;
+    margin: 3rem auto 0;
+    padding: 0 1.5rem 3rem;
+  }
+  .endnotes-rule {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .endnotes-rule::before, .endnotes-rule::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--hairline);
+  }
+  .endnotes-rule span {
+    font-size: 0.8rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+  .endnote {
+    display: flex;
+    gap: 1.1rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin-bottom: 1.5rem;
+  }
+  .endnote .n {
+    flex: 0 0 auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--gold);
+    min-width: 1.4rem;
+    text-align: right;
+  }
+  .endnote p { margin-bottom: 0.7rem; }
+  .endnote p:last-child { margin-bottom: 0; }
+  .endnote .src {
+    font-size: 0.92rem;
+    color: #6e6852;
+  }
+  .endnote .ar {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+    text-align: right;
+    font-size: 1.25rem;
+    line-height: 2;
+    color: var(--ink);
+    display: block;
+    margin: 0.5rem 0;
+  }
+  .endnote blockquote {
+    border-left: 2px solid var(--hairline);
+    padding-left: 1rem;
+    margin: 0.6rem 0;
+    font-style: italic;
+  }
+  a.fnback {
+    text-decoration: none;
+    color: var(--gold);
+    margin-left: 0.35rem;
+  }
+  a.fnback:hover, a.fnback:focus { color: var(--royal); }
+  .endnote:target, .endnote:target .n { color: var(--ink); }
+  .endnote:target {
+    background: var(--cream-panel);
+    outline: 1px solid var(--hairline);
+    padding: 0.8rem 1rem;
+    border-radius: 4px;
+  }
+
+  /* ============ FOOTER ============ */
+  footer.site-foot {
+    background: var(--royal-deep);
+    color: #b9c4da;
+    text-align: center;
+    padding: 2.6rem 1.5rem;
+    font-size: 0.95rem;
+    border-top: 4px solid var(--gold);
+  }
+  footer.site-foot .foot-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.18em;
+    color: var(--gold-bright);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (max-width: 560px) {
+    body { font-size: 1.12rem; }
+    .translators-preface { padding: 2rem 1.4rem 1.6rem; }
+    blockquote.saying { font-size: 1.3rem; margin-right: 0; }
+    .ayah-arabic { font-size: 1.55rem; }
+    .byline-block { padding: 1rem 1.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="basmala">&#65021;</div>
+  <div class="series-label">AHRA Translations &nbsp;·&nbsp; Uṣūl al-Fiqh</div>
+  <h1 class="article-title">A Translation of Imām Bazdawī's Preface to <em>Uṣūl al-Bazdawī</em></h1>
+  <p class="article-subtitle">Kanz al-Wuṣūl ilā Maʿrifat al-Uṣūl</p>
+  <div class="byline-block">
+    <span class="role">Authored by</span>
+    <span class="name">Imām Fakhr al-Islām ʿAlī b. Muḥammad al-Bazdawī al-Ḥanafī</span>
+    <span class="role">Narrations sourced by</span>
+    <span class="name">Imām ʿAllāmah Qāsim b. Quṭlūbughā al-Ḥanafī</span>
+    <span class="role">Adapted by</span>
+    <span class="name">Amjad Nawaz, for AHRA</span>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ TRANSLATOR'S PREFACE ============ -->
+  <div class="section-eyebrow">Before the Text</div>
+  <h2 class="section-head">Translator's Preface</h2>
+  <hr class="head-rule">
+
+  <div class="translators-preface">
+    <p>There is something truly magical about reading the books of the earliest scholars in a field. Where subsequent books often present their books' methodologies, a history of the science, its nomenclature, etc., the first books of a science have an arcane feel to them, as if they are not books, but windows that allow one to see into the beginning of the science itself — an entire corpus, even.</p>
+
+    <p>So how does one preface the first book in a field? How does one write the first words that inspire the future?</p>
+
+    <p>By going further backward, of course.</p>
+
+    <p><em>Kanz al-Wuṣūl ilā Maʿrifat al-Uṣūl</em>, more famously known as <em>Uṣūl al-Bazdawī</em> in eponymous tribute to its author, is a literary masterpiece. After all, writing a book to which all subsequent legal scholarship is indebted is no simple task, nor one easily replicated. To add to its uniqueness is that, while most early, even "ancient" Islamic works of literature contain little to no preface — those that do offer preambles usually offer only brief prefatory remarks or engage in epistolary discussion — Imām Bazdawī's preface seems to fully grasp the magnitude of what it is about to achieve. No one before in Ḥanafī history has written at length about the fundamental principles by which the entire school of thought operates. Now, Bazdawī steps in to fill that void.</p>
+
+    <p>As such, Bazdawī's preface is a very preparatory one. It distinguishes between the two essential sciences that shape any good scholar, and, indeed, any good Muslim: ʿAqīdah and Fiqh (the latter including ḥadīth as a practical science). He then highlights the prestigious position of Imām Abū Ḥanīfah and his students in both fields. Hence, it is a preface that provides the fundamental history of both sciences insofar as the Ḥanafī madhhab is concerned. In it, Bazdawī outlines the prototype which he now endeavors to refine for the first time in history.</p>
+
+    <p>It is a preface whose words are worth reading, for it is the preface of a work whose words have rung all throughout juristic history, for all time.</p>
+
+    <p class="signoff">— Translator</p>
+  </div>
+
+  <div class="ornament">۞ ۞ ۞</div>
+
+  <!-- ============ THE TRANSLATION ============ -->
+  <div class="section-eyebrow">The Muqaddimah</div>
+  <h2 class="section-head">In the Name of Allah, the Magnanimous, the Merciful</h2>
+  <hr class="head-rule">
+
+  <p class="dropcap">Praise be to Allah, the Creator of souls and the Provider of sustenance, the Originator of marvels, and the Lawgiver of the divine laws of a pleasing religion, a radiant light, a reminder for mankind, and a means to the eternal abode of peace. I praise Him for His boundless grace and power, and I seek His help in attaining His Pleasure and the means of His Forgiveness.</p>
+
+  <p>I bear witness that there is no god but Allah, with no partners, and I bear witness that Muhammad is His servant and Messenger. May Allah send blessings upon him, his family, his companions, and upon all the prophets and messengers and their followers.</p>
+
+  <p class="attribution">Thus writes the esteemed Imām, the ascetic,<br>Abū al-Ḥasan ʿAlī b. Muḥammad al-Bazdawī:</p>
+
+  <p>Knowledge is of two types:</p>
+
+  <ol class="knowledge-list">
+    <li><span class="list-term">Knowledge of the Divine Singularity and Its Attributes</span> (ʿAqīdah)</li>
+    <li><span class="list-term">Knowledge of Jurisprudence, Constitution, and Law</span> (Fiqh)</li>
+  </ol>
+
+  <div class="ornament">۞</div>
+
+  <div class="section-eyebrow">The First Type of Knowledge</div>
+  <h2 class="section-head">ʿAqīdah</h2>
+  <hr class="head-rule">
+
+  <p>The fundamental purpose of the first is to hold fast to the Book of Allah and the Sunnah, to avoid whims and heresy, and to adhere to the Way of the Sunnah and Endoxa,<a class="fnref" href="#fn1" id="ref1">1</a> the consensuses which the Ṣaḥābah and Tābiʿīn agreed upon, the righteous tread, and our teachers acquired, may Allah have mercy on them all.</p>
+
+  <p>Part of that consensus were our pious predecessors, namely, Imām Abū Ḥanīfah, Imām Abū Yūsuf, Imām Muḥammad, and the rest of their acolytes.</p>
+
+  <p>Historically, Imām Abū Ḥanīfah had a book written on the topic (ʿaqīdah) called <em>al-Fiqh al-Akbar</em>. Therein, he establishes the God Attributes and the concept of Predestination from Allah Most High for both good and bad, and that all occurrences are due to His Will. He demonstrated that we have the ability to perform our actions, as well as the fact that every action of every servant is created via the creative agency of Allah Most High. He also refutes the idea that God must do what is best for His servants (<em>"al-qawl bi al-aṣlaḥ"</em>).</p>
+
+  <p>He also wrote a book called <em>al-ʿĀlim wa al-Mutaʿallim</em>, and a third called <em>al-Risālah</em>. In <em>al-Risālah</em>, he writes:</p>
+
+  <blockquote class="saying">
+    "No one shall be anathematized (yukfar) for a sin, nor will he be excommunicated from faith because of it (sin). Instead, mercy shall be sought for him."<a class="fnref" href="#fn2" id="ref2">2</a>
+  </blockquote>
+
+  <p>Thus, he was, in the knowledge of credal fundaments, a truthful doyen.</p>
+
+  <p>It is reliably narrated from Imām Abū Yūsuf, Allah's mercy be upon him, that he said:</p>
+
+  <blockquote class="saying">
+    "I debated with Imām Abū Ḥanīfah on the issue of the Quran's Creation for six months. By the end, my opinion sided with his that anyone who says the Quran is created is a disbeliever."<a class="fnref" href="#fn3" id="ref3">3</a>
+  </blockquote>
+
+  <p>The same sentiment is also reliably transmitted from Imām Muḥammad.<a class="fnref" href="#fn4" id="ref4">4</a></p>
+
+  <p>As such, the various issues from our scholars, both in our tomes and in our shorter books, denote very clearly that they never leaned toward any form of Secessionism (Iʿtizāl), or toward any other evil impulses.</p>
+
+  <p>Instead, they advocated for the truth of veridically seeing Allah with our vision in the Afterworld, the truth of sepulchral punishment for whoever Allah wills, and for the truth of the creation of Paradise and Hellfire — to such an extent that Abū Ḥanīfah, may Allah have mercy on him, said to Jahm [b. Ṣafwān]:</p>
+
+  <blockquote class="saying">
+    "Get away from me, disbeliever."<a class="fnref" href="#fn5" id="ref5">5</a>
+  </blockquote>
+
+  <p>They advocated for the truth of all the occurrences of the Afterworld as spoken of by the Book of Allah and the Sunnah.</p>
+
+  <p>And this is all a chapter long in its exposition.</p>
+
+  <div class="ornament">۞</div>
+
+  <div class="section-eyebrow">The Second Type of Knowledge</div>
+  <h2 class="section-head">Fiqh</h2>
+  <hr class="head-rule">
+
+  <p>The second type [of knowledge], the knowledge of [jurisprudential] branches, otherwise known as "fiqh", is of three subtypes:</p>
+
+  <ol class="knowledge-list">
+    <li><span class="list-term">Knowledge of legislation</span> (mashrūʿ) itself.</li>
+    <li><span class="list-term">An elite recognition</span> (itqān) <span class="list-term">of legislation.</span> In other words, knowing the canonical texts and their meanings, as well as having proper retention of [legal] principles and their subordinate issues.</li>
+    <li><span class="list-term">Praxis on those legislations,</span> [a goal] until which knowledge (read: theory) by itself has no purpose.</li>
+  </ol>
+
+  <p>If every single one of these subtypes is achieved, a person has achieved "fiqh".</p>
+
+  <p>This idea is even denoted when Allah titles the knowledge of the Sharīʿah 'Wisdom'. He Most Hallowed says:</p>
+
+  <figure class="ayah">
+    <div class="ayah-arabic">يُؤْتِي الْحِكْمَةَ مَن يَشَاءُ ۚ وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا</div>
+    <figcaption class="ayah-translation">
+      He gives Wisdom to whoever He wills. And whoever is given Wisdom has been given a Great Boon.<a class="fnref" href="#fn6" id="ref6">6</a>
+      <span class="ayah-ref">Quran 2:269</span>
+    </figcaption>
+  </figure>
+
+  <p>Ibn ʿAbbās (raḍiya Allāhu ʿanhumā) interprets 'Wisdom', wherever it appears in the Quran, as 'Knowledge of the Lawful and the Unlawful.'<a class="fnref" href="#fn7" id="ref7">7</a></p>
+
+  <p>Allah Most High also says:</p>
+
+  <figure class="ayah">
+    <div class="ayah-arabic">ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ</div>
+    <figcaption class="ayah-translation">
+      Call to the path of your Lord with Wisdom and Good Exhortation.<a class="fnref" href="#fn8" id="ref8">8</a>
+      <span class="ayah-ref">Quran 16:125</span>
+    </figcaption>
+  </figure>
+
+  <p>Meaning: [Call to the path of your Lord] with the fiqh of the Sharīʿah, because the term 'Wisdom' is originally an expression for knowledge coupled with practice.</p>
+
+  <p>Likewise, the origin of this term, which is derived from the concept of "fiqh" (understanding), further supports this definition: knowledge characterized by elite precision, coupled with the practice of applying that knowledge.</p>
+
+  <p>A poet once said:</p>
+
+  <div class="couplet">
+    I sent forth to them a studhorse (qarm) to plunge stolidly in (dhā iqḥām)…<br>
+    An expert (ṭibb), an understanding practitioner (faqīh), sailing from barge to barge.<a class="fnref" href="#fn9" id="ref9">9</a>
+  </div>
+
+  <p>The poet called the studhorse a "faqīh" because of its knowledge of how to breed properly and how not to breed properly, as well as its ability to apply that knowledge accordingly.</p>
+
+  <p>Anyone who understands this point will be an absolute faqīh. If not, he will be an unformed faqīh; a jurist from only some angles but not others.</p>
+
+  <p>Allah Most High reinforces this concept with His Exalted Verse:</p>
+
+  <figure class="ayah">
+    <div class="ayah-arabic">فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ</div>
+    <figcaption class="ayah-translation">
+      If only there was a group from every faction of them that stayed back, a group that could gain deep, practical understanding (li yatafaqqahū) of religion and warn their people when they return to them.<a class="fnref" href="#fn10" id="ref10">10</a>
+      <span class="ayah-ref">Quran 9:122</span>
+    </figcaption>
+  </figure>
+
+  <p>Allah qualifies this group of people with the quality of "warning", which, in this context, refers to 'calling their people to learn knowledge and practice on it'.</p>
+
+  <p>The Prophet ﷺ once said, <em>"The best of you in Jāhiliyyah will be the best of you in Islam, if they gain deep, practical understanding (faquhū)."</em><a class="fnref" href="#fn11" id="ref11">11</a></p>
+
+  <p>He ﷺ also said, <em>"Whenever Allah wills good for a servant, He grants them deep, practical understanding (yufaqqihhu) of the religion."</em><a class="fnref" href="#fn12" id="ref12">12</a></p>
+
+  <p>Our scholars (the Ḥanafiyyah) were the vanguards of this forefront; they held the highest rank and maximum degree of knowledge in regards to the Sharīʿah. They were Men of God in their knowledge of the Book (Quran) and Prophetic Tradition (Sunnah), and their adherence to the exemplary model. In other words, they were the champions of ḥadīth and its meanings.</p>
+
+  <div class="ornament">۞</div>
+
+  <div class="section-eyebrow">The Ḥanafiyyah</div>
+  <h2 class="section-head">Champions of Ḥadīth</h2>
+  <hr class="head-rule">
+
+  <p>As for the "meanings" part, the scholars have accepted them in this regard, to the extent they titled them, "The Scholars of Rationale (Raʾy)," with "rationale" being another word for the same term, "fiqh", that we delineated above.</p>
+
+  <p>These scholars were also at the forefront of ḥadīth; this point is especially obvious when they allow for abrogation of the Quran via the Sunnah, because of how epistemically demonstrative they considered the Sunnah.</p>
+
+  <p>They practiced on marāsīl, sticking to the Sunnah and ḥadīth, and they believed that acting on marāsīl was better than acting on reason, for whoever denies [the epistemic value] of marāsīl has, in turn, denied a large amount of the Sunnah, acting on subsidiary issues yet crippling the primary principles.</p>
+
+  <p>They gave preference to the transmissions of anonymous narrators over mere reason.</p>
+
+  <p>They gave preference to the statements of Ṣaḥābah over mere reason.</p>
+
+  <p>Imām Muḥammad (raḥimahu Allāh) writes in <em>Kitāb al-Qaḍāʾ</em>:</p>
+
+  <blockquote class="saying">
+    "A ḥadīth cannot stand without rationale, and yet rationale cannot stand without ḥadīth. This point exists to such an extent that a person who is not well-versed in ḥadīth, or knows ḥadīth yet fails at reasoning, is not suitable for judiciary or consultation."<a class="fnref" href="#fn13" id="ref13">13</a>
+  </blockquote>
+
+  <p>To prove a point: Imām Muḥammad's books were filled with ḥadīth.</p>
+
+  <div class="ornament">۞</div>
+
+  <div class="section-eyebrow">Conclusion</div>
+  <h2 class="section-head">Final Words</h2>
+  <hr class="head-rule">
+
+  <p>This is a book that seeks to clarify the canonical texts with their meanings, specifically by defining the primary principles [of law] and their subordinate discussions on a proviso of succinctness and brevity, if God Wills.</p>
+
+  <p class="colophon">
+    Any providence given to me is only because of God.<br>
+    Upon Him I trust, and to Him I turn.<br>
+    God is sufficient for us all. What a glorious guardian!
+  </p>
+
+</main>
+
+<!-- ============ ENDNOTES ============ -->
+<section class="endnotes">
+  <div class="endnotes-rule"><span>Notes</span></div>
+
+  <div class="endnote" id="fn1">
+    <div class="n">1</div>
+    <div>
+      <p>The closest singular translation for the Arabic <em>"ijmāʿ"</em> — that is, the unanimous consensus of traditional Muslim scholars — seems to be the Greek word <em>"endoxa"</em>. Originally used by Aristotle in <em>Topics</em>, "endoxa," as defined by Aristotle himself, refers to "those opinions accepted by everyone or by the majority or by the wise, either by all of them or by most or by the most notable and reputable (endoxois)." While Aristotle's expressed definition seems to imply that the word "endoxa" may refer to either scholarly consensus (ijmāʿ) or the majority (jumhūr), the latter not being a demonstrative epistemological source for legal truth, its application seems more in line with the former. C.D.C. Reeve, translator of many of Aristotle's works, writes in his preface to his translation of Aristotle's <em>Politics</em>, in exposition of Aristotle's definition:</p>
+      <blockquote>"The many cannot disagree with the wise about them, nor can 'one or the other of these two classes disagree among themselves'. If there is such disagreement, what we have is a problem. Indeed, if just one notable philosopher rejects a proposition that everyone else accepts, that is sufficient to create a problem. It follows that endoxa are deeply unproblematic beliefs — beliefs based on experience or perception to which there is simply no worthwhile opposition of any sort."</blockquote>
+      <p class="src">See: Aristotle, and Reeves. <em>Politics</em>. Indianapolis/Cambridge, United States of America: Hackett Publishing Company, 1998. Preface; pg. xx.<a class="fnback" href="#ref1" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn2">
+    <div class="n">2</div>
+    <div>
+      <p>While the translator could not find the exact quote as mentioned by Bazdawī — perhaps the author had access to another recension of the epistle — very similar points are expressed throughout <em>al-ʿĀlim wa al-Mutaʿallim</em> by Imām Abū Ḥanīfah. For example, in a beautiful syllogistic parable, Imām Abū Ḥanīfah compares Muslims who commit venial sins (ṣaghīrah) and Muslims who commit atrocities (kabīrah) to, respectively, a sailor on a river (boatman) versus a sailor on an ocean (seafarer). Both are susceptible to drowning,</p>
+      <blockquote>"and yet I hope salvation for both of them, except that I fear drowning more for the seafarer than the boatman, and I am more assured in my hope for the boatman than for the seafarer. Similarly, I fear more for the Muslim who commits atrocities than the Muslim who commits venials, and I have more hope for the Muslim who commits venials than the Muslim who commits, and yet I still retain a level of hope and fear for both based on their actions."</blockquote>
+      <p>Later in the treatise, the Great Imām writes:</p>
+      <blockquote>"The greatest of all torments will be only for the disbeliever, because there is no sin graver than disbelief. However, this believer has not disbelieved in Allah. Instead, he has disobeyed some of Allah's commands, and so he will be punished based on the actions he perpetrates, and will not be punished based on the actions he does not commit, like a man who murders and does not steal will be punished for murder, not theft."</blockquote>
+      <p>Nonetheless, the closest Arabic passage found by the translator matching Bazdawī's quotation may be found not in <em>Risālat Abī Ḥanīfah ilā ʿUthmān al-Battī</em>, but in Imām Abū Ḥanīfah's <em>al-Fiqh al-Absaṭ</em>: "No one from the Ahl al-Qiblah will be anathematized (yukfar) for a sin, nor will he be excommunicated (tunfā) from faith…"</p>
+      <p class="src">See: Imām Abū Ḥanīfah. <em>al-ʿĀlim wa al-Mutaʿallim: Riwāyat Abī Muqātil ʿan Abī Ḥanīfah Raḍiyy Allāh ʿAnhumā: wa Yalīhi Risālat Abī Ḥanīfah ilā ʿUthmān al-Battī thumm al-Fiqh al-Absaṭ, Riwāyat Abī Muṭīʿ ʿan Abī Ḥanīfah Raḥimahum Allāh</em>. Edited by Muḥammad Zāhid Kawtharī, n.d. Pg. 17 (parable), 30 (punishment secendum), &amp; 40 (al-Absaṭ).<a class="fnback" href="#ref2" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn3">
+    <div class="n">3</div>
+    <div>
+      <p>While neither Bazdawī nor Dr. Sāʾid Bakdāsh (ḥafiẓahu Allāh) present a chain for this statement, one can be found in Shams al-Dīn al-Dhahabī's <em>al-ʿUluww li al-ʿAliyy al-Ghaffār</em>, with only slight discrepancy in the Arabic wording.</p>
+      <span class="ar">وقال ابن أبي حاتم الحافظ: حدثنا أحمد بن محمد بن مسلم، حدثنا علي بن الحسن الكراعي قال: قال أبو يوسف: ناظرت أبا حنيفة ستة أشهر، فاتفق رأينا على أن من قال القرآن مخلوق فهو كافر.</span>
+      <p class="src">See: Dhahabī, Shams al-Dīn Muḥammad b. Aḥmad. <em>al-ʿUluww li al-ʿAliyy al-Ghaffār</em>. Edited by ʿAbd al-Raḥmān ʿUthmān. 2nd ed. Madīnah, Bāb al-Raḥmah, Saudi Arabia: al-Maktabah al-Salafiyyah, 1968. Pg. 112.<a class="fnback" href="#ref3" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn4">
+    <div class="n">4</div>
+    <div>
+      <p>Ibid. Pg. 113. While the quote in <em>al-ʿUluww</em> for Imām Muḥammad is not a sentiment involving Imām Abū Ḥanīfah per se, it reinforces the concept that Imām Abū Ḥanīfah's students believed that the Quran, as meaningful intent from Allah, was uncreated. Furthermore, since it is established that Imām Abū Yūsuf debated Imām Abū Ḥanīfah on the issue (most likely for mental and argumentative training rather than actual dispute), it is likely Imām Muḥammad did the same.<a class="fnback" href="#ref4" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn5">
+    <div class="n">5</div>
+    <div>
+      <p>Jahm b. Ṣafwān, the founder of the infamous Jahmiyyah, denied the punishment of the grave, as well as the existence of Paradise and Hellfire. In a 900-page Arabic dissertation on Jahm b. Ṣafwān, his credal opinions, and their spread and influence throughout Islamic history, Dr. Yasir Qadhi writes:</p>
+      <blockquote>"Abū Ḥanīfah declared, 'Whoever says, "I know of no such punishment of the grave," then he is from the destroyed Jahmiyyah, for he has denied the verse of He Most High: ((We shall torment them twice over)) [Quran 9:101], i.e., the punishment of the grave. And [he has denied] His verse Most High: ((Indeed, prepared for those who oppress is a torment before that, but most of them have no idea)) [Quran 52:47].' In this statement, there exists a very strong indication that Jahm denied the punishment of the grave, especially since Abū Ḥanīfah was a contemporary to Jahm, as was mentioned prior."</blockquote>
+      <p>Dr. Qadhi later presents a second chapter delineating Jahm b. Ṣafwān's denial of the permanence of Jannah and Jahannam (similar to Ibn Taymiyyah's opinion regarding Hellfire), where he writes:</p>
+      <blockquote>"Jahm's opinion in this regard is well-known and widespread, and the statements of the pious predecessors are transmitted en masse on this topic. As such, his opinion has become a defining characteristic of his school, neither held nor stated by anyone who attributes themselves to Islam, save an extremely mild few, at their head: Jahm b. Ṣafwān."</blockquote>
+      <p class="src">See: Qadhi, Yasir. 2005. <em>Maqālāt al-Jahm b. Ṣafwān wa Atharuhā fī al-Firaq al-Islāmiyyah</em>. 1st ed. Vol. 2. Riyadh, Saudi Arabia: Dār Aḍwāʾ al-Salaf. Pg. 667 (sepulchral punishment) &amp; 859 (termination of creation).<a class="fnback" href="#ref5" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn6">
+    <div class="n">6</div>
+    <div>
+      <p>Quran 2:269.<a class="fnback" href="#ref6" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn7">
+    <div class="n">7</div>
+    <div>
+      <p>In his independent takhrīj (the process of extracting narrations with their chains from their primary sources) for <em>Uṣūl al-Bazdawī</em>, ʿAllāmah Qāsim b. Quṭlūbughā writes:</p>
+      <blockquote>"Ibn ʿAbbās's interpretation of 'Wisdom' in the Quran as referring to knowledge of Ḥalāl and Ḥarām was transmitted by Ibn Jarīr al-Ṭabarī: ⇒ al-Muthannā ⇒ ʿAbd-Allāh b. Ṣāliḥ ⇒ Muʿāwiyah → ʿAlī → Ibn ʿAbbās who, regarding the verse… said: 'I.e., An intimate recognition (maʿrifah) of the Quran, including its abrogating and abrogated verses, its clear and ambiguous verses, its prior and latter verses, and its prescriptions and proscriptions (ḥalālih wa ḥarāmih).' The same is also narrated by Ibn Abī Ḥātim from his father, from Abū Ṣāliḥ, with the same chain and text. Both authors also extract that Mujāhid (translator's note: Mujāhid was Ibn ʿAbbās's flagbearer in Quranic exegesis) said: 'It (the term 'Wisdom' in the verse) refers to knowledge, fiqh (deep, practical understanding), and the Quran.'"</blockquote>
+      <p class="src">See: Bazdawī, &amp; Bakdāsh. <em>Uṣūl al-Bazdawī</em>. 2nd ed. Beirut, Lebanon: Dār al-Sirāj, 2016. Footnote on pages 91 and 92.<a class="fnback" href="#ref7" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn8">
+    <div class="n">8</div>
+    <div>
+      <p>Quran 16:125.<a class="fnback" href="#ref8" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn9">
+    <div class="n">9</div>
+    <div>
+      <p>The couplet, poeticized by ʿAṭāʾ al-Sindī, refers to a studhorse, or stud camel, sent to a group of female camels to breed them. The stud (the qarm) breeds with each female specimen (elucidated by the euphemism 'dhā iqḥām'), and it does so with precision and knowledge (ṭibban faqīhan), moving (lit. "sailing") from one female to the next continuously.</p>
+      <p class="src">See: <em>al-Intiṣāf</em>, as part of the marginalia for: Zamakhsharī, Abū al-Qāsim Maḥmūd b. ʿUmar. <em>al-Kashhāf ʿan Ḥaqāʾiq Ghawāmiḍ al-Tanzīl wa ʿUyūn al-Aqāwīl fī Wujūh al-Taʾwīl</em>. Edited by Muṣṭafā Ḥusayn Aḥmad. 3rd ed. Vol. 3. Cairo, Egypt: Dār al-Rayyān, 1987. Footnote on page 185.<a class="fnback" href="#ref9" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn10">
+    <div class="n">10</div>
+    <div>
+      <p>Quran 9:122.<a class="fnback" href="#ref10" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn11">
+    <div class="n">11</div>
+    <div>
+      <p>Narrated by Abū Hurayrah (raḍiya Allāhu ʿanhu) in <em>Ṣaḥīḥ al-Bukhārī</em>, Kitāb Aḥādīth al-Anbiyāʾ (Chronicles of the Prophets):</p>
+      <span class="ar">«فَخِيَارُكُمْ فِي الْجَاهِلِيَّةِ خِيَارُكُمْ فِي الْإِسْلَامِ إِذَا فَقُهُوا»</span>
+      <p class="src">See: Bukhārī, Muḥammad b. Ismāʿīl. <em>Ṣaḥīḥ al-Bukhārī</em>. 1st ed. Damascus, Syria: Dār Ibn Kathīr, 2002. 833, #3374.<a class="fnback" href="#ref11" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn12">
+    <div class="n">12</div>
+    <div>
+      <p>ʿAllāmah Ibn Quṭlūbughā identifies the ḥadīth with its wording as presented by Bazdawī ("إذا أراد") in Ibn ʿAbd al-Barr's <em>Jāmiʿ Bayān al-ʿIlm wa Faḍlih</em>, narrated through Muʿāwiyah (raḍiya Allāhu ʿanhu). The more common wording ("مَن يُرِد") may be found in the Ṣaḥīḥayn, also narrated through Muʿāwiyah (raḍiya Allāhu ʿanhu).</p>
+      <p class="src">See: Bazdawī, <em>Uṣūl</em>. Pg. 92, footnote 2.<a class="fnback" href="#ref12" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+  <div class="endnote" id="fn13">
+    <div class="n">13</div>
+    <div>
+      <p>This statement is yet to be found in any official print or manuscript of <em>al-Aṣl</em>, though Dr. Baynukālin cites a similar saying of Imām Muḥammad as found in <em>al-Kāfī</em> of al-Ḥākim al-Shahīd and <em>al-Mabsūṭ</em> of Sarakhsī.</p>
+      <p class="src">See: Baynukālin, Muḥammad. <em>al-Aṣl</em>. Vol. Preface. Dār Ibn Ḥazm, 2012. Page 285, 286.<a class="fnback" href="#ref13" aria-label="Back to text">&#8617;&#65038;</a></p>
+    </div>
+  </div>
+
+</section>
+
+<footer class="site-foot">
+  <span class="foot-mark">AHRA</span>
+  Abu Hanifah Research Association · Translation Series<br>
+  <em>Kanz al-Wuṣūl ilā Maʿrifat al-Uṣūl</em> — Imām Fakhr al-Islām al-Bazdawī
+</footer>
+
+</body>
+</html>
